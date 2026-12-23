@@ -1,3 +1,7 @@
-# port-folio — code guide
+# Portfolio source guide
 
-Open [`index.html`](./index.html) for the portfolio page and [`preview.png`](./preview.png) for its preview image. The repository also contains project images such as [`linkup.png`](./linkup.png) and [`scribble.png`](./scribble.png).
+- `build.mjs` generates the pages using Node.js built-ins. Set the optional medium value to a verified profile URL.
+- `style.css` defines the responsive layout.
+- `signal.js` draws the home page illustration.
+- Project screenshots are resolv.png, rag.png, scribble2.png and linkup.png.
+- GitHub Pages serves the root of main.
